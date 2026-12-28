@@ -4,27 +4,139 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
-<title>daengnyang-care</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>댕냥케어 - 강아지·고양이 건강 기록</title>
+<meta name="description" content="일상 기록부터 진료·복약·비용까지, 가족이 함께 쓰는 강아지·고양이 건강 기록 앱 댕냥케어를 준비하고 있습니다.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="댕냥케어 - 강아지·고양이 건강 기록">
+<meta property="og:description" content="일상 기록부터 진료·복약·비용까지, 가족이 함께 쓰는 반려동물 건강 기록 앱">
+<meta property="og:url" content="https://daengnyang.at-once.kr/">
+<meta property="og:image" content="https://daengnyang.at-once.kr/img/share.png">
+<link rel="icon" href="/img/icon.png">
 <style>
-  body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #F8F8F5; color: #252C29; }
-  main { max-width: 560px; margin: 0 auto; padding: 48px 24px; }
-  .brand { font-size: 14px; color: #727970; letter-spacing: 0.02em; }
-  h1 { font-size: 28px; margin: 8px 0 16px; }
-  p { line-height: 1.7; color: #485546; }
-  .badge { display: inline-block; background: #F0EBFF; color: #6D3BFF; border-radius: 999px; padding: 4px 12px;
-    font-size: 13px; font-weight: 600; }
-  a { color: #6D3BFF; }
-  footer { margin-top: 40px; font-size: 13px; color: #727970; }
+:root{color-scheme:light;--p:#6D3BFF;--deep:#2B1470;--ink:#17151F;--sub:#55515F;--mist:#F1ECFF;--sun:#FFC45C}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;font:17px/1.7 Pretendard,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,sans-serif;color:var(--ink);background:#fff;word-break:keep-all;overflow-wrap:anywhere;overflow-x:clip}
+img{display:block;max-width:100%}
+h1,h2,h3,p{margin:0}
+h1,h2{letter-spacing:-.03em;font-weight:800;text-wrap:balance}
+h2{font-size:clamp(28px,4vw,42px);line-height:1.28}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:6px}
+.w{max-width:1120px;margin:0 auto;padding-inline:max(5vw,20px)}
+.hero{background:var(--p);color:#fff;overflow:hidden}
+nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:18px}
+nav b{font-size:21px;letter-spacing:-.02em}
+nav div{display:flex;gap:4px}
+nav a{padding:10px 12px;text-decoration:none;font-size:16px;font-weight:600}
+nav a:hover,footer a:hover{text-decoration:underline;text-underline-offset:4px}
+.top{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);gap:24px;align-items:center;min-height:580px}
+.top h1{font-size:clamp(34px,4.7vw,54px);line-height:1.2}
+.top p{margin-top:20px;font-size:19px;max-width:27em}
+.state{display:inline-block;margin-top:28px;background:var(--sun);color:#2A1A00;font-weight:700;border-radius:14px;padding:12px 20px}
+.scene{position:relative;height:580px}
+.ph{background:#17151F;border-radius:38px;padding:9px;box-shadow:0 22px 44px #1b0a5c59}
+.ph div{border-radius:30px;overflow:hidden;background:#F5F5F8}
+.ph img{width:100%;height:auto}
+.rec{margin-top:-33%}.vis,.cos{margin-top:-24%}
+.scene .ph{position:absolute;left:50%;top:26px;width:300px;transform:translateX(-50%)}
+.scene>img{position:absolute;bottom:0;height:206px;width:auto;max-width:none}
+.dog{left:calc(50% - 290px)}.cat{right:calc(50% - 284px)}
+.sec{padding-block:clamp(64px,8vw,112px)}
+.lead{color:var(--sub);margin-top:14px;font-size:18px;max-width:34em}
+.f{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,6vw,88px);align-items:center;margin-top:56px}
+.f:nth-of-type(even) .pic{order:2}
+.pic{background:var(--mist);border-radius:32px;height:430px;overflow:hidden;padding-top:40px}
+.pic .ph{width:min(270px,76%);margin:0 auto}
+.f:nth-of-type(even) .pic{background:#FFF1D6}
+h3{font-size:clamp(24px,2.8vw,31px);line-height:1.35;letter-spacing:-.02em}
+.f p{margin-top:12px;color:var(--sub)}
+.f ul{list-style:none;margin:20px 0 0;padding:0}
+.f li{padding:11px 0;border-top:1px solid #E7E3EF;font-weight:600}
+.story{background:var(--deep);color:#fff}
+.story .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,6vw,80px);align-items:center}
+.story p{margin-top:18px;color:#DCD3FA;max-width:33em}
+.story .end{color:#fff;font-weight:700;font-size:20px}
+figure{margin:0}figure img{width:100%;height:auto;border-radius:24px}figcaption{margin-top:12px;color:#DCD3FA;font-size:15px}
+.fam{background:var(--sun);color:#2A1A00;overflow:hidden}
+.fam .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end}
+.fam p{margin-top:16px;max-width:30em}.row{display:flex;justify-content:center;align-items:flex-end;gap:10px}.row img{width:31%;height:auto}
+details{border-top:1px solid #E1DBEE;padding:4px 0}details:last-of-type{border-bottom:1px solid #E1DBEE}.faq h2{margin-bottom:28px}
+summary{cursor:pointer;font-weight:700;font-size:18px;padding:14px 0}details p{color:var(--sub);padding:0 0 18px;max-width:42em}
+.info{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,6vw,88px)}
+.info h2{font-size:26px}.info p{margin-top:12px;color:var(--sub)}
+.mail{display:inline-block;margin-top:18px;background:var(--p);color:#fff;font-weight:700;text-decoration:none;border-radius:14px;padding:13px 20px}
+footer{background:#F6F4FB;color:var(--sub);font-size:15px}
+footer .w{display:flex;flex-wrap:wrap;gap:6px 20px;justify-content:space-between;padding-block:26px}
+footer a{display:inline-block;padding:9px 0;margin-right:18px}
+@media(max-width:800px){
+ body{font-size:16px}
+ .top{grid-template-columns:minmax(0,1fr);gap:0;padding-top:20px}
+ .top p{font-size:17px}
+ .scene{height:430px;margin-top:20px}
+ .scene .ph{width:236px;top:20px}
+ .scene>img{height:158px}.dog{left:max(-6px,calc(50% - 192px))}.cat{right:max(-6px,calc(50% - 188px))}
+ .f{grid-template-columns:minmax(0,1fr);margin-top:52px;gap:24px}
+ .f:nth-of-type(even) .pic{order:0}
+ .pic{height:350px;padding-top:30px}
+ .fam .w{gap:0}.fam .sec{padding-bottom:28px}.story .w,.info,.fam .w{grid-template-columns:minmax(0,1fr)}
+ nav a{padding:10px 7px;font-size:15px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
+<header class="hero"><div class="w">
+  <nav aria-label="페이지 안 이동"><b>댕냥케어</b><div><a href="#features">기능</a><a href="#story">이야기</a><a href="#faq">질문</a><a href="#contact">문의</a></div></nav>
+  <div class="top">
+    <div>
+      <h1>강아지와 고양이의<br>하루와 건강을<br>한곳에</h1>
+      <p>밥과 물, 산책과 놀이부터 진료·복약·비용까지. 가족이 함께 쓰는 반려동물 건강 기록 앱입니다.</p>
+      <span class="state">안드로이드 앱 출시 준비 중</span>
+    </div>
+    <div class="scene">
+      <div class="ph"><div><img src="img/home.webp" width="640" height="1293" alt="댕냥케어 홈 화면. 오늘 기록과 복약, 산책이 한눈에 보인다"></div></div>
+      <img class="dog" src="img/bichon.webp" alt=""><img class="cat" src="img/salgu.webp" alt="">
+    </div>
+  </div>
+</div></header>
 <main>
-  <div class="brand">at~once</div>
-  <h1>daengnyang-care</h1>
-  <span class="badge">준비 중</span>
-  <p>강아지와 고양이의 일상 건강 기록을 가족이 함께 관리하는 앱을 준비하고 있습니다. 출시 일정과 자세한 소개는 정해지는 대로 이곳에 안내합니다.</p>
-  <footer><a href="/privacy/">개인정보처리방침</a> · <a href="/account-deletion/">계정 삭제(탈퇴) 요청</a></footer>
+<section class="sec" id="features"><div class="w">
+  <h2>매일 적고, <span style="white-space:nowrap">필요할 때</span> 꺼내 보세요</h2>
+  <p class="lead">강아지는 강아지답게, 고양이는 고양이답게. 등록한 종에 맞춰 기록 항목과 안내가 달라집니다.</p>
+  <div class="f"><div class="pic"><div class="ph"><div><img class="rec" src="img/record.webp" width="640" height="1293" alt="기록 추가 화면"></div></div></div>
+    <div><h3>몇 번의 터치로 남기는 하루</h3><p>자주 쓰는 기록은 홈에서 바로 저장합니다. 여러 마리를 키우면 같은 내용을 함께 적을 수 있어요.</p><ul><li>식사·물·간식·체중</li><li>산책·놀이·배변·구토</li><li>호흡수와 건강 체크</li></ul></div></div>
+  <div class="f"><div class="pic"><div class="ph"><div><img src="img/cal.webp" width="640" height="1293" alt="한 달 기록과 일정을 보는 캘린더 화면"></div></div></div>
+    <div><h3>약과 접종 날짜를 알림으로</h3><p>매일, N시간마다, 매월처럼 반복되는 일정을 만들어 두면 휴대폰이 알려 줍니다.</p><ul><li>복약·예방약·접종·검진 일정</li><li>한 달을 모아 보는 캘린더</li></ul></div></div>
+  <div class="f"><div class="pic"><div class="ph"><div><img class="vis" src="img/visits.webp" width="640" height="1293" alt="진료 기록 목록 화면"></div></div></div>
+    <div><h3>병원에 갈 때 보여 줄 기록</h3><p>진료와 처방, 검사 결과를 사진·PDF 원본과 함께 보관하고 기간별 요약을 PDF로 만듭니다.</p><ul><li>체중과 기록의 변화를 그래프로</li><li>검사지 사진에서 수치 읽어 오기(저장 전 직접 확인)</li><li>지역별 동물병원 찾기</li></ul></div></div>
+  <div class="f"><div class="pic"><div class="ph"><div><img class="cos" src="img/cost.webp" width="640" height="1293" alt="이번 달 진료비와 생활비를 보는 비용 화면"></div></div></div>
+    <div><h3>진료비와 생활비도 함께</h3><p>영수증을 찍으면 금액과 날짜를 읽어 와 입력을 도와줍니다. 저장하기 전에 직접 확인하세요.</p><ul><li>항목별 지출과 한 달 예산</li><li>보험 청구 준비용 PDF</li></ul></div></div>
+  <div class="f"><div class="pic"><div class="ph"><div><img src="img/cards.webp" width="640" height="1293" alt="건강 상식 카드 목록 화면"></div></div></div>
+    <div><h3>그림으로 쉽게 보는 건강 상식</h3><p>산책, 음식, 응급 상황까지 출처를 밝힌 교육 정보를 카드로 봅니다.</p><ul><li>나이와 계절에 맞춘 할 일</li><li>강아지와 고양이 카드를 따로 보기</li></ul></div></div>
+</div></section>
+<section class="fam"><div class="w"><div class="sec"><h2>“약 먹였어?” 대신 기록을 보세요</h2><p>초대 코드로 가족을 부르면 같은 기록을 함께 보고 씁니다. 누가 남긴 기록인지 보이고, 실수로 지운 기록은 30일 안에 되살릴 수 있어요.</p></div><div class="row"><img src="img/bichon.webp" alt=""><img src="img/boni.webp" alt=""><img src="img/muu.webp" alt=""></div></div></section>
+<section class="story sec" id="story"><div class="w">
+  <div><h2>여덟 권의 노트에서 시작했습니다</h2>
+    <p>첫 반려견은 다섯 살 무렵부터 자주 아팠습니다. 수술을 하고, 병원을 다니고, 응급실로 달려갔습니다. 할 수 있는 건 매일 적는 일이었습니다.</p>
+    <p>열 살 생일을 며칠 앞두고 아이는 곁을 떠났습니다. 노트는 어느새 여덟 권이 되었고, 지금도 적고 있습니다.</p>
+    <p>이 마음을 더 쉽게, 빠짐없이 남기고 싶어 댕냥케어를 만들기 시작했습니다. 고양이를 키우는 친구들과 길고양이의 밥을 챙기는 가족 덕분에 고양이도 함께하게 됐습니다.</p>
+    <p class="end">오늘의 작은 기록이, 함께하는 내일로.</p></div>
+  <figure><img src="img/notes.webp" width="1200" height="900" alt="약과 몸무게, 시간을 손글씨로 빼곡히 적은 스프링 노트 여러 권"><figcaption>약과 몸무게, 시간까지 손으로 적은 실제 노트</figcaption></figure>
+</div></section>
+<section class="sec faq" id="faq"><div class="w"><h2>자주 묻는 질문</h2>
+<details open><summary>언제 쓸 수 있나요?</summary><p>안드로이드 앱을 먼저 준비하고 있습니다. 출시하면 이 페이지에 내려받기 버튼을 올리겠습니다.</p></details>
+<details><summary>강아지와 고양이를 함께 키워도 되나요?</summary><p>네. 등록할 때 종을 고르면 기록 항목과 안내가 그에 맞춰 달라집니다.</p></details>
+<details><summary>가족과 같이 쓸 수 있나요?</summary><p>네. 초대 코드로 초대하면 그 아이의 기록을 함께 보고 쓸 수 있습니다.</p></details>
+<details><summary>기록과 사진은 안전한가요?</summary><p>통신은 암호화하고, 권한이 없는 사람은 볼 수 없도록 서버에서 검사합니다. 광고·행동 분석용 추적 도구는 쓰지 않습니다. 자세한 내용은 <a href="/privacy/">개인정보처리방침</a>에 있습니다.</p></details>
+<details><summary>앱이 병을 진단해 주나요?</summary><p>아니요. 기록과 출처를 밝힌 교육 정보만 제공합니다. 의심 증상이 있으면 동물병원에서 진료를 받으세요.</p></details>
+</div></section>
+<section class="sec" id="contact" style="padding-top:0"><div class="w info">
+  <div><h2>건강 정보 안내</h2><p>앱의 건강 안내는 출처를 밝힌 교육 정보이며 수의사 검토 전입니다. 댕냥케어는 진단이나 치료를 하지 않습니다. 의심 증상이 있으면 동물병원에서 진료를 받으세요.</p><p>이 페이지의 앱 화면은 지어낸 예시 기록으로 찍었습니다.</p></div>
+  <div><h2>궁금한 점이 있으신가요?</h2><p>앱에 대한 질문과 의견을 메일로 보내 주세요.</p><a class="mail" href="mailto:daengnyangcare@gmail.com">daengnyangcare@gmail.com</a></div>
+</div></section>
 </main>
+<footer><div class="w"><div><a href="/privacy/">개인정보처리방침</a><a href="/account-deletion/">계정 삭제(탈퇴) 요청</a></div><div style="padding:9px 0">at~once · 댕냥케어(daengnyang-care)</div></div></footer>
 </body>
 </html>
