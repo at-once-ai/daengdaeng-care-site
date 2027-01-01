@@ -1,13 +1,13 @@
 {
  "source": "행정안전부_동물_동물병원 조회서비스(디지털융합플랫폼·공공데이터포털)",
  "note": "인허가 정보 기준(2일 전 현행화). 영업 중 ≠ 지금 진료 중 — 방문 전 전화로 확인하세요.",
- "updatedAt": "2026-12-01T01:12:43.795Z",
+ "updatedAt": "2027-01-01T01:17:19.985Z",
  "areas": [
   {
    "sido": "서울특별시",
    "file": "seoul.json",
-   "count": 989,
-   "updatedAt": "2026-12-01T01:12:43.795Z",
+   "count": 992,
+   "updatedAt": "2027-01-01T01:17:19.985Z",
    "sigungu": [
     "강남구",
     "강동구",
@@ -39,8 +39,8 @@
   {
    "sido": "부산광역시",
    "file": "busan.json",
-   "count": 283,
-   "updatedAt": "2026-11-27T01:54:24.656Z",
+   "count": 280,
+   "updatedAt": "2027-01-01T01:17:19.985Z",
    "sigungu": [
     "강서구",
     "금정구",
@@ -64,7 +64,7 @@
    "sido": "대구광역시",
    "file": "daegu.json",
    "count": 216,
-   "updatedAt": "2026-11-27T01:54:24.656Z",
+   "updatedAt": "2027-01-01T01:17:19.985Z",
    "sigungu": [
     "군위군",
     "남구",
@@ -81,7 +81,7 @@
    "sido": "인천광역시",
    "file": "incheon.json",
    "count": 263,
-   "updatedAt": "2026-11-27T01:54:24.656Z",
+   "updatedAt": "2027-01-01T01:17:19.985Z",
    "sigungu": [
     "강화군",
     "검단구",
@@ -99,8 +99,8 @@
   {
    "sido": "대전광역시",
    "file": "daejeon.json",
-   "count": 119,
-   "updatedAt": "2026-11-27T01:54:24.656Z",
+   "count": 120,
+   "updatedAt": "2027-01-01T01:17:19.985Z",
    "sigungu": [
     "대덕구",
     "동구",
@@ -132,8 +132,8 @@
   {
    "sido": "경기도",
    "file": "gyeonggi.json",
-   "count": 1418,
-   "updatedAt": "2026-12-01T01:12:43.795Z",
+   "count": 1424,
+   "updatedAt": "2027-01-01T01:17:19.985Z",
    "sigungu": [
     "가평군",
     "고양시",
@@ -197,8 +197,8 @@
   {
    "sido": "충청북도",
    "file": "chungbuk.json",
-   "count": 187,
-   "updatedAt": "2026-11-27T01:54:24.656Z",
+   "count": 188,
+   "updatedAt": "2027-01-01T01:17:19.985Z",
    "sigungu": [
     "괴산군",
     "단양군",
@@ -216,8 +216,8 @@
   {
    "sido": "충청남도",
    "file": "chungnam.json",
-   "count": 300,
-   "updatedAt": "2026-11-27T01:54:24.656Z",
+   "count": 301,
+   "updatedAt": "2027-01-01T01:17:19.985Z",
    "sigungu": [
     "계룡시",
     "공주시",
@@ -239,8 +239,8 @@
   {
    "sido": "전북특별자치도",
    "file": "jeonbuk.json",
-   "count": 225,
-   "updatedAt": "2026-11-27T01:54:24.656Z",
+   "count": 224,
+   "updatedAt": "2027-01-01T01:17:19.985Z",
    "sigungu": [
     "고창군",
     "군산시",
@@ -262,7 +262,7 @@
    "sido": "전남광주통합특별시",
    "file": "jeonnam-gwangju.json",
    "count": 371,
-   "updatedAt": "2026-11-27T01:54:24.656Z",
+   "updatedAt": "2027-01-01T01:17:19.985Z",
    "sigungu": [
     "강진군",
     "고흥군",
@@ -296,8 +296,8 @@
   {
    "sido": "경상북도",
    "file": "gyeongbuk.json",
-   "count": 367,
-   "updatedAt": "2026-11-27T01:54:24.656Z",
+   "count": 366,
+   "updatedAt": "2027-01-01T01:17:19.985Z",
    "sigungu": [
     "경산시",
     "경주시",
@@ -326,8 +326,8 @@
   {
    "sido": "경상남도",
    "file": "gyeongnam.json",
-   "count": 366,
-   "updatedAt": "2026-12-01T01:12:43.795Z",
+   "count": 367,
+   "updatedAt": "2027-01-01T01:17:19.985Z",
    "sigungu": [
     "거제시",
     "거창군",
@@ -352,8 +352,8 @@
   {
    "sido": "제주특별자치도",
    "file": "jeju.json",
-   "count": 119,
-   "updatedAt": "2026-11-27T01:54:24.656Z",
+   "count": 118,
+   "updatedAt": "2027-01-01T01:17:19.985Z",
    "sigungu": [
     "서귀포시",
     "제주시"
